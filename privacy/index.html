@@ -160,7 +160,7 @@
 
 <section class="card" id="en-purchases">
   <h2><span class="num">6</span>Fajr Pro purchases</h2>
-  <p>Fajr Pro is an optional auto-renewing subscription (monthly or annual). You need no account with us: the subscription belongs to your Apple Account or Google account. The alarm works without it and can always be stopped.</p>
+  <p>Fajr Pro is an auto-renewing subscription (monthly or annual). You need no account with us: the subscription belongs to your Apple Account or Google account. In iPhone 1.0.4 and Android 1.0 it is optional; from iPhone 1.0.5 and Android 1.1 (upcoming) the app needs it or its free trial. An alarm that is already ringing can always be stopped.</p>
   <div class="platforms">
     <div class="platform"><span class="pill ios">iPhone · App Store</span>
       <ul>
@@ -177,12 +177,13 @@
         <li><strong>Payment</strong> happens in Google Play's purchase screen and is processed entirely by Google. Neither the app nor we ever see your card or payment method.</li>
         <li><strong>What the app receives from Google Play</strong>, on the phone: plan prices, the result of a purchase and your subscription details: the plan, its state (completed or pending), whether it auto-renews, its purchase token and Google's signed purchase record, which includes the order number. The app checks Google's signature on the phone with a public key built into the app.</li>
         <li><strong>What the app sends</strong>: only the purchase token, to Google Play itself, to acknowledge a new purchase as Google requires. Nothing is sent to us.</li>
-        <li><strong>What the app stores</strong>: only whether Fajr Pro is active, pending, auto-renewing, and when Google Play last confirmed it. It does not store the purchase token, order number or purchase record. This status is excluded from backups.</li>
+        <li><strong>What the app stores</strong>: whether Fajr Pro is active, pending, auto-renewing, and when Google Play last confirmed it. From version 1.1 (upcoming) also: the purchase time of the active subscription (from Google's signed record), whether a subscription was ever active on this phone, when Google Play could last not be reached, and the end date of a free trial bought on this phone (the purchase time plus the trial length Google Play showed). It does not store the purchase token, order number or purchase record. This status is excluded from backups. From version 1.1 the Android app needs an active subscription or free trial, and this status decides whether it can be used.</li>
+        <li><strong>Your Fajr plan</strong> (Android 1.1, upcoming): your answers to the welcome questions (what makes waking up for Fajr hard, and your goal), the challenge you choose and the language of these screens. They stay on your phone, only to personalize the app's screens, and are never sent to us.</li>
         <li><strong>What we see</strong>: Google Play Console shows us order details (such as order number, plan, price, country and status), never payment details. We use them only to manage subscriptions and refunds and to answer you.</li>
       </ul>
     </div>
   </div>
-  <p>The apps contact the App Store or Google Play only while you use the app's screens. The alarm never waits for the store when it rings.</p>
+  <p>The apps contact the App Store or Google Play while you use the app's screens; from version 1.1 the Android app also asks Google Play for your subscription status after you stop an alarm and after the phone restarts or the app is updated. The alarm never waits for the store when it rings.</p>
 </section>
 
 <section class="card" id="en-leaves">
@@ -241,7 +242,7 @@
   <h2><span class="num">12</span>Your choices</h2>
   <ul>
     <li>Use the app without location permission by choosing a city or typing coordinates.</li>
-    <li>Use the QR code challenge, which needs only the camera (free on Android and in the current iPhone version 1.0.4; from the upcoming iPhone version 1.0.5, part of the subscription).</li>
+    <li>Use the QR code challenge, which needs only the camera (free on Android 1.0 and in the current iPhone version 1.0.4; from the upcoming iPhone version 1.0.5 and Android version 1.1, part of the subscription).</li>
     <li>Withdraw any permission in your phone's settings at any time.</li>
     <li>Turn off backups in your phone's settings.</li>
     <li>Ask us any question about your data, or to delete emails you sent us, at <a href="mailto:fajrwakeapp@gmail.com">fajrwakeapp@gmail.com</a>.</li>
@@ -394,7 +395,7 @@
 
 <section class="card" id="ar-purchases">
   <h2><span class="num">٦</span>مشتريات فجر Pro</h2>
-  <p>فجر Pro اشتراك اختياري يتجدد تلقائيًا (شهري أو سنوي). لا تحتاج إلى حساب لدينا، فالاشتراك مرتبط بحساب Apple أو حساب Google. المنبه يعمل دونه، ويمكن إيقافه دائمًا.</p>
+  <p>فجر Pro اشتراك يتجدد تلقائيًا (شهري أو سنوي). لا تحتاج إلى حساب لدينا، فالاشتراك مرتبط بحساب Apple أو حساب Google. وهو اختياري في الآيفون 1.0.4 وأندرويد 1.0، ومن الآيفون 1.0.5 وأندرويد 1.1 (القادمين) يحتاجه التطبيق أو تجربته المجانية. ويمكن دائمًا إيقاف منبه يرن بالفعل.</p>
   <div class="platforms">
     <div class="platform"><span class="pill ios">آيفون · App Store</span>
       <ul>
@@ -411,12 +412,13 @@
         <li><strong>الدفع</strong> يتم في نافذة الشراء الخاصة بـ Google Play وتتولاه Google بالكامل. لا يرى التطبيق ولا نرى نحن بطاقتك أو وسيلة دفعك أبدًا.</li>
         <li><strong>ما يستلمه التطبيق من Google Play</strong> على الهاتف: أسعار الخطط، ونتيجة الشراء، وتفاصيل اشتراكك: الخطة، وحالتها (مكتمل أو قيد الانتظار)، وهل يتجدد تلقائيًا، ورمز الشراء (<span lang="en" dir="ltr">purchase token</span>)، وسجل الشراء الموقّع من Google وفيه رقم الطلب. ويتحقق التطبيق من توقيع Google على الهاتف بمفتاح عام مضمّن فيه.</li>
         <li><strong>ما يرسله التطبيق</strong>: رمز الشراء فقط، إلى Google Play نفسها، لتأكيد استلام الشراء الجديد كما تشترط Google. ولا يُرسل شيء إلينا.</li>
-        <li><strong>ما يحفظه التطبيق</strong>: هل فجر Pro فعّال أو قيد الانتظار أو يتجدد تلقائيًا، ووقت آخر تأكيد من Google Play فقط. لا يحفظ رمز الشراء ولا رقم الطلب ولا سجل الشراء، وتُستثنى هذه الحالة من النسخ الاحتياطي.</li>
+        <li><strong>ما يحفظه التطبيق</strong>: هل فجر Pro فعّال أو قيد الانتظار أو يتجدد تلقائيًا، ووقت آخر تأكيد من Google Play. ومن الإصدار 1.1 (القادم) أيضًا: وقت شراء الاشتراك الفعّال (من سجل Google الموقّع)، وهل سبق أن كان اشتراك فعّالًا على هذا الهاتف، ووقت تعذّر الوصول إلى Google Play، وتاريخ انتهاء تجربة مجانية اشتُريت على هذا الهاتف (وقت الشراء مضافًا إليه مدة التجربة التي عرضتها Google Play). لا يحفظ رمز الشراء ولا رقم الطلب ولا سجل الشراء، وتُستثنى هذه الحالة من النسخ الاحتياطي. ومن الإصدار 1.1 يحتاج تطبيق أندرويد إلى اشتراك فعّال أو تجربة مجانية، وتحدد هذه الحالة إمكان استخدامه.</li>
+        <li><strong>خطتك لصلاة الفجر</strong> (أندرويد 1.1، القادم): إجاباتك عن أسئلة الترحيب (ما يصعّب عليك الاستيقاظ لصلاة الفجر، وهدفك) والتحدي الذي تختاره ولغة هذه الشاشات. تبقى على هاتفك، وتُستخدم فقط لتخصيص شاشات التطبيق، ولا تُرسل إلينا أبدًا.</li>
         <li><strong>ما نراه نحن</strong>: تعرض لنا Google Play Console تفاصيل الطلب (مثل رقم الطلب والخطة والسعر والبلد والحالة)، ولا تعرض بيانات الدفع أبدًا. نستخدمها فقط لإدارة الاشتراكات والاستردادات والرد عليك.</li>
       </ul>
     </div>
   </div>
-  <p>لا يتصل التطبيقان بـ App Store أو Google Play إلا أثناء استخدامك شاشات التطبيق، ولا ينتظر المنبه المتجر أبدًا عند الرنين.</p>
+  <p>يتصل التطبيقان بـ App Store أو Google Play أثناء استخدامك شاشات التطبيق، ومن الإصدار 1.1 يسأل تطبيق أندرويد أيضًا Google Play عن حالة اشتراكك بعد إيقاف المنبه وبعد إعادة تشغيل الهاتف أو تحديث التطبيق. ولا ينتظر المنبه المتجر أبدًا عند الرنين.</p>
 </section>
 
 <section class="card" id="ar-leaves">
@@ -475,7 +477,7 @@
   <h2><span class="num">١٢</span>خياراتك</h2>
   <ul>
     <li>استخدم التطبيق دون إذن الموقع باختيار مدينة أو كتابة الإحداثيات.</li>
-    <li>استخدم تحدي رمز QR، ولا يحتاج إلا إلى الكاميرا (مجاني على أندرويد وفي إصدار الآيفون الحالي 1.0.4، ومن إصدار الآيفون 1.0.5 القادم ضمن الاشتراك).</li>
+    <li>استخدم تحدي رمز QR، ولا يحتاج إلا إلى الكاميرا (مجاني على أندرويد 1.0 وفي إصدار الآيفون الحالي 1.0.4، ومن إصدار الآيفون 1.0.5 وإصدار أندرويد 1.1 القادمين ضمن الاشتراك).</li>
     <li>اسحب أي إذن من إعدادات هاتفك في أي وقت.</li>
     <li>أوقف النسخ الاحتياطي من إعدادات هاتفك.</li>
     <li>راسلنا بأي سؤال عن بياناتك، أو لحذف رسائلك إلينا، على <a href="mailto:fajrwakeapp@gmail.com" class="ltr">fajrwakeapp@gmail.com</a>.</li>
